@@ -226,3 +226,4 @@ time,site,ok,total,failures
 2026-12-23T01:38:18.985Z,https://me.nova360.io,7,8,"ir4:no result"
 2026-12-23T08:34:40.461Z,https://me.nova360.io,6,8,"ir3:Connection timed out ir4:no result"
 2026-12-23T15:57:48.693Z,https://me.nova360.io,7,8,"ir4:no result"
+2026-12-23T21:10:29.939Z,https://me.nova360.io,6,7,"ir3:Connection timed out"
