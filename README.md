@@ -1,6 +1,6 @@
 # uptime
 
-[![Uptime](https://github.com/johnkangari/nova360-uptime/actions/workflows/uptime.yml/badge.svg)](https://github.com/johnkangari/nova360-uptime/actions/workflows/uptime.yml) [![Iran reachability](https://github.com/johnkangari/nova360-uptime/actions/workflows/iran.yml/badge.svg)](https://github.com/johnkangari/nova360-uptime/actions/workflows/iran.yml)
+[![Uptime](https://github.com/sam-kangari/nova360-uptime/actions/workflows/uptime.yml/badge.svg)](https://github.com/sam-kangari/nova360-uptime/actions/workflows/uptime.yml) [![Iran reachability](https://github.com/sam-kangari/nova360-uptime/actions/workflows/iran.yml/badge.svg)](https://github.com/sam-kangari/nova360-uptime/actions/workflows/iran.yml)
 
 Scheduled checks for me.nova360.io and desk.nova360.io.
 
